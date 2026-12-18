@@ -1,6 +1,6 @@
 # Yahyo Skills
 
-Design workflows for Claude Code and Codex by [@gowithyahyo](https://instagram.com/gowithyahyo).
+Design workflows for Claude Code and Codex by [@gowithyahyo](https://instagram.com/yahyosama_).
 
 ## Hero Color Reveal
 
