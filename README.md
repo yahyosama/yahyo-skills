@@ -1,19 +1,31 @@
-
 # Yahyo Skills
 
-Small, repeatable design workflows by Yahyo-sama.
+Design workflows for Claude Code and Codex by [@gowithyahyo](https://instagram.com/gowithyahyo).
 
 ## Hero Color Reveal
 
-Turn one landing-page hero into three aligned frames for a short color-reveal Reel. The skill plans the frames, accent palette, voiceover, and cut. It can also help export the frames when your workspace has the source and export tools. It does not need access to social accounts.
+Turn one landing-page hero into three matched frames (`01-base`, `02-before`, `03-after`) and a tight 10-second voiceover script showing how a single accent color changes the whole screen.
 
-### Use in Codex
+### Examples
 
-1. Download this repository and copy the `skills/hero-color-reveal` folder into `.agents/skills/` inside your project.
-2. Open that project in Codex and try this prompt with your own hero screenshot or source:
+| Daymark | Matcha | Morning Crumb |
+| :---: | :---: | :---: |
+| ![Daymark](examples/assets/daymark.jpg) | ![Matcha](examples/assets/matcha.jpg) | ![Morning Crumb](examples/assets/morning-crumb.jpg) |
+| **#405C88 → #FFF4E6 → #FF826F** | **#4C773B → #2E2238 → #F2E385** | **#164CC4 → #E89234 → #D4F038** |
 
-   > $hero-color-reveal Use my hero as the base. Keep the headline, layout, and crop locked. Reveal coral only in the blossoms. Give me three frames and a 10-second Reel plan, or an export checklist if you can't render the frames.
+See [examples/examples.md](examples/examples.md) for the exact hex codes and voiceover lines used for each.
 
-You can also paste `SKILL.md` into a chat with your hero screenshot to get the shot plan without installing anything.
+### Install
 
-See [the blossom example](examples/daymark.md) for a completed shot plan.
+**Claude Code**
+Copy the `skills/hero-color-reveal` folder into `.claude/skills/` in your project (or `~/.claude/skills/` to use it everywhere).
+
+**Codex**
+Copy the `skills/hero-color-reveal` folder into `.agents/skills/` in your project.
+
+### Use
+
+Drop a screenshot or reference of your hero into your chat and run:
+
+```text
+/hero-color-reveal Use this hero as the base. Keep the layout, headline, and crop locked. Reveal [your accent color] only on [the object]. Give me the palette, 3 matched frames, and the short voiceover line.
