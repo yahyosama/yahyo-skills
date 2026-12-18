@@ -8,11 +8,11 @@ Turn one landing-page hero into three matched frames (`01-base`, `02-before`, `0
 
 ### Examples
 
-<p align="center">
-  <img src="examples/assets/daymark.jpg" width="32%" alt="Daymark" />
-  <img src="examples/assets/matcha.jpg" width="32%" alt="Matcha" />
-  <img src="examples/assets/morning-crumb.jpg" width="32%" alt="Morning Crumb" />
-</p>
+![Daymark](examples/assets/daymark.jpg)
+
+![Matcha](examples/assets/matcha.jpg)
+
+![Morning Crumb](examples/assets/morning-crumb.jpg)
 
 See [examples/examples.md](examples/examples.md) for the exact hex codes and voiceover lines used for each.
 
