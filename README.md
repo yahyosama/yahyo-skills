@@ -1,6 +1,6 @@
 # Yahyo Skills
 
-Design workflows for Claude Code and Codex by [@gowithyahyo](https://instagram.com/yahyosama_).
+Design workflows for Claude Code and Codex by [@yahyosama_](https://instagram.com/yahyosama_).
 
 ## Hero Color Reveal
 
@@ -29,3 +29,7 @@ Drop a screenshot or reference of your hero into your chat and run:
 
 ```text
 /hero-color-reveal Use this hero as the base. Keep the layout, headline, and crop locked. Reveal [your accent color] only on [the object]. Give me the palette, 3 matched frames, and the short voiceover line.
+```
+
+*(In Codex, use `$hero-color-reveal` instead of `/`.)*
+No install? Just paste the contents of `skills/hero-color-reveal/SKILL.md` into any chat with your hero screenshot.
