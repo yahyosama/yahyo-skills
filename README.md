@@ -11,17 +11,14 @@ Turn one landing-page hero into three matched frames (`01-base`, `02-before`, `0
 | Daymark | Matcha | Morning Crumb |
 | :---: | :---: | :---: |
 | ![Daymark](examples/assets/daymark.jpg) | ![Matcha](examples/assets/matcha.jpg) | ![Morning Crumb](examples/assets/morning-crumb.jpg) |
-| **#405C88 → #FFF4E6 → #FF826F** | **#4C773B → #2E2238 → #F2E385** | **#164CC4 → #E89234 → #D4F038** |
 
 See [examples/examples.md](examples/examples.md) for the exact hex codes and voiceover lines used for each.
 
 ### Install
 
-**Claude Code**
-Copy the `skills/hero-color-reveal` folder into `.claude/skills/` in your project (or `~/.claude/skills/` to use it everywhere).
+**Claude Code:** Copy the `skills/hero-color-reveal` folder into `.claude/skills/` in your project (or `~/.claude/skills/` to use it everywhere).
 
-**Codex**
-Copy the `skills/hero-color-reveal` folder into `.agents/skills/` in your project.
+**Codex:** Copy the `skills/hero-color-reveal` folder into `.agents/skills/` in your project.
 
 ### Use
 
